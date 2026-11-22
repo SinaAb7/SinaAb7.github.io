@@ -1,0 +1,105 @@
+# Sina Abdollahi
+
+> Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems. Member of the NetSys Lab, supervised by Hamed Haddadi and Marios Kogias.
+
+- Homepage: https://sinaab7.github.io/
+- Email: sinaabdollahip@gmail.com
+- Résumé (PDF, 2 pages): https://sinaab7.github.io/resume.pdf
+- CV (PDF, 2 pages): https://sinaab7.github.io/cv.pdf
+- Google Scholar: https://scholar.google.com/citations?user=dXslr1cAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0008-3024-3106
+- Imperial profile: https://profiles.imperial.ac.uk/s.abdollahi22
+- GitHub: https://github.com/SinaAb7
+- Location: London, United Kingdom
+
+## Bio
+
+I am a PhD student in Computing at Imperial College London, working at the intersection of Confidential Computing, Systems Security, and AI. My research focuses on building trustworthy agentic (and AI) systems using hardware-backed isolation guarantees and compartmentalization. I am a member of the NetSys Lab, supervised by Hamed Haddadi and Marios Kogias.
+
+## Research interests
+
+Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
+
+## Publications
+
+1. **AgenTEE: Confidential LLM Agent Execution on Edge Devices** (2026)
+   Sina Abdollahi, Mohammad M. Maheri, Javad Forough, Amir Al Sadi, Josh Millar, David Kotz, Marios Kogias, Hamed Haddadi.
+   EuroMLSys '26: Proceedings of the Sixth European Workshop on Machine Learning and Systems, 2026.
+   Runs the agent runtime, inference engine, and third-party applications in separately attested confidential VMs on Arm CCA, with under 5.15% overhead compared to a multi-process deployment on a commodity OS.
+   - [PDF](https://sinaab7.github.io/papers/agentee-2026.pdf)
+   - [arXiv](https://arxiv.org/abs/2604.18231)
+   - [ACM](https://doi.org/10.1145/3805621.3807660)
+   - [Code](https://github.com/comet-cc/AgenTEE)
+
+2. **Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components** (2026)
+   Amir Al Sadi, Sina Abdollahi, Adrien Ghosn, Hamed Haddadi, Marios Kogias.
+   The 2026 ACM SIGOPS Annual Technical Conference (ATC 2026), 2026.
+   Presents Mica, a confidential computing architecture on Arm CCA that lets tenants define, restrict, and attest every communication path between components, so pipelines of TEEs do not have to trust one another.
+   - [PDF](https://sinaab7.github.io/papers/mica-2026.pdf)
+   - [arXiv](https://arxiv.org/abs/2603.03403)
+   - [Code](https://github.com/c3infer/c3infer)
+
+3. **CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA** (2026)
+   Sina Abdollahi, Amir Al Sadi, David Kotz, Marios Kogias, Hamed Haddadi.
+   11th IEEE European Symposium on Security and Privacy (EuroS&P), 2026.
+   Adds Confidential Shared Memory to Arm CCA firmware so confidential VMs can share memory that the hypervisor cannot read, cutting CPU cycles for inter-CVM communication by up to 209× compared to encrypted channels.
+   - [PDF](https://sinaab7.github.io/papers/caec-2026.pdf)
+   - [arXiv](https://arxiv.org/abs/2512.01594)
+   - [Code](https://github.com/comet-cc/CAEC)
+   - [Project page](https://caec-paper.github.io/)
+
+4. **An Early Experience with Confidential Computing Architecture for On-Device Model Protection** (2025)
+   Sina Abdollahi, Mohammad M. Maheri, Sandra Siby, Marios Kogias, Hamed Haddadi.
+   IEEE European Symposium on Security and Privacy Workshops (SysTEX), 2025.
+   - [PDF](https://sinaab7.github.io/papers/early-experience-cca-2025.pdf)
+   - [IEEE](https://ieeexplore.ieee.org/document/11129511)
+   - [arXiv](https://arxiv.org/abs/2504.08508)
+
+5. **GuaranTEE: Towards Attestable and Private ML with CCA** (2024)
+   Sandra Siby, Sina Abdollahi, Mohammad M. Maheri, Marios Kogias, Hamed Haddadi.
+   EuroMLSys '24: Proceedings of the 4th Workshop on Machine Learning and Systems, 2024.
+   A framework for attestable, private machine learning on edge devices that runs models inside Arm CCA realms, with an openly released prototype.
+   - [PDF](https://sinaab7.github.io/papers/guarantee-2024.pdf)
+   - [ACM](https://dl.acm.org/doi/10.1145/3642970.3655845)
+   - [arXiv](https://arxiv.org/abs/2404.00190)
+   - [Code](https://github.com/comet-cc/GuaranTEE)
+
+6. **P4: Towards Private, Personalized, and Peer-to-Peer Learning** (2024)
+   Mohammad Mahdi Maheri, Sandra Siby, Sina Abdollahi, Anastasia Borovykh, Hamed Haddadi.
+   arXiv preprint, 2024.
+   - [PDF](https://sinaab7.github.io/papers/p4-2024.pdf)
+   - [arXiv](https://arxiv.org/abs/2405.17697)
+
+7. **Highly Efficient and Revocable CP-ABE with Outsourcing Decryption for IoT** (2023)
+   Sina Abdollahi, Javad Mohajeri, Mahmoud Salmasizadeh.
+   The ISC International Journal of Information Security (ISeCure), 2023.
+   - [ResearchGate](https://www.researchgate.net/profile/Sina-Abdollahi/publication/364184693_Highly_Efficient_and_Revocable_CP-ABE_with_Outsourcing_Decryption_for_IoT_extended_version)
+
+## Experience
+
+- Research Intern, Microsoft Azure Research (Jun 2026 – Aug 2026). Azure Office of the CTO, Cambridge, United Kingdom.
+- Graduate Research Assistant (Apr 2023 – present). Imperial College London.
+- Engineering Intern (Jul 2018 – Sept 2018). Shahrood Telecommunication Center, Iran.
+
+## Teaching
+
+- Teaching Assistant, Sensing and IoT Laboratory (Sept–Dec 2024 and Sept–Dec 2025). Imperial College London.
+- Teaching Assistant, System Performance Engineering (Jan–Mar 2024 and Jan–Mar 2025). Imperial College London.
+- Teaching Assistant, Mathematics of Cryptography (Sept–Dec 2021). Sharif University of Technology.
+
+## Education
+
+- PhD in Computing, Imperial College London (Apr 2023 – present). London, United Kingdom. Supervisors: Hamed Haddadi and Marios Kogias.
+- MSc in Electrical Engineering (Secure Communication and Cryptography), Sharif University of Technology (Sept 2019 – Mar 2022). Tehran, Iran. Thesis: analysis of lightweight attribute-based encryption schemes, with two new schemes proposed. GPA 3.74 / 4.00. Ranked 3rd of 10 MSc students.
+- BSc in Electrical Engineering (Communication Systems), Ferdowsi University of Mashhad (Sept 2015 – Sept 2019). Mashhad, Iran. GPA 3.86 / 4.00. Ranked 3rd of 150 BSc students.
+
+## Skills
+
+- Programming languages: C, C++, Rust, Python, MATLAB
+- Systems and platforms: Arm CCA, Linux, Windows
+- Low-level and virtualisation: KVM, Hyper-V, kvmtool, QEMU, OpenVMM
+
+## Projects
+
+- [COMET](https://comet-cc.github.io/): An initiative from the NetSys Lab at Imperial College London on using confidential computing architectures to provide private, trusted, and configurable machine-learning models on consumer devices.
+- [C3Infer](https://c3infer.github.io/): Compartmentalized, Confidential, and Certified AI Inference: a joint project on secure multi-component pipelines for trusted execution environments, targeting Arm CCA.
