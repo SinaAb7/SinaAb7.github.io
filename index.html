@@ -451,6 +451,9 @@
   footer { border-top: 1px solid var(--line); padding: 24px 0 44px; color: var(--muted); font-size: 14.5px; }
 
   @media print {
+    :root, :root[data-theme] { --bg: #fff; --surface: #fff; --text: #111; --muted: #444; --line: #ccc; --accent: #1f6f6b; --accent-soft: #eee; color-scheme: light; }
+    .hero { background: none; }
+    #theme-toggle { display: none; }
     nav { display: none; }
     body { background: #fff; font-size: 12pt; }
     .pub { break-inside: avoid; }
