@@ -62,6 +62,53 @@
     },
     {
       "@type": "ScholarlyArticle",
+      "name": "Airlock: Robust Sandboxing and Governance of Rogue Agents",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Sina Abdollahi",
+          "@id": "https://sinaab7.github.io/#me"
+        },
+        {
+          "@type": "Person",
+          "name": "Amir Al Sadi"
+        },
+        {
+          "@type": "Person",
+          "name": "Marios Kogias"
+        },
+        {
+          "@type": "Person",
+          "name": "Hamed Haddadi"
+        },
+        {
+          "@type": "Person",
+          "name": "Adrien Ghosn"
+        },
+        {
+          "@type": "Person",
+          "name": "Antoine Delignat-Lavaud"
+        },
+        {
+          "@type": "Person",
+          "name": "Manuel Costa"
+        },
+        {
+          "@type": "Person",
+          "name": "Mark Russinovich"
+        }
+      ],
+      "datePublished": "2026",
+      "isPartOf": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2611.31010",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://sinaab7.github.io/papers/airlock-2026.pdf"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
       "name": "AgenTEE: Confidential LLM Agent Execution on Edge Devices",
       "author": [
         {
@@ -371,12 +418,12 @@
   .tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
   .tags li { background: var(--accent-soft); color: var(--accent); padding: 4px 12px; border-radius: 6px; font-size: 15px; }
 
-  .pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
-  .pub { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
-  .pub h3 { font: 600 18px/1.35 var(--serif); margin: 0 0 6px; text-wrap: balance; }
+  .pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .pub { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 13px 18px; }
+  .pub h3 { font: 600 17px/1.35 var(--serif); margin: 0 0 3px; text-wrap: balance; }
   .authors { margin: 0 0 4px; font-size: 15.5px; color: var(--muted); }
   .authors b { color: var(--text); font-weight: 600; }
-  .venue { margin: 0 0 8px; font-size: 15.5px; font-style: italic; }
+  .venue { margin: 0 0 5px; font-size: 15.5px; font-style: italic; }
   .summary { margin: 0 0 10px; font-size: 15.5px; }
   .pub-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; align-items: baseline; }
   details { font-size: 15px; }
@@ -410,7 +457,6 @@
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -446,10 +492,18 @@
     <ul class="pubs">
       <li class="year">2026</li>
       <li class="pub">
+        <h3>Airlock: Robust Sandboxing and Governance of Rogue Agents</h3>
+        <p class="authors"><b>Sina Abdollahi</b>, Amir Al Sadi, Marios Kogias, Hamed Haddadi, Adrien Ghosn, Antoine Delignat-Lavaud, Manuel Costa, Mark Russinovich</p>
+        <p class="venue">arXiv preprint, 2026</p>
+        <div class="pub-links">
+          <a href="papers/airlock-2026.pdf">PDF</a>
+          <a href="https://arxiv.org/abs/2611.31010">arXiv</a>
+        </div>
+      </li>
+      <li class="pub">
         <h3>AgenTEE: Confidential LLM Agent Execution on Edge Devices</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Mohammad M. Maheri, Javad Forough, Amir Al Sadi, Josh Millar, David Kotz, Marios Kogias, Hamed Haddadi</p>
         <p class="venue">EuroMLSys &#x27;26: Proceedings of the Sixth European Workshop on Machine Learning and Systems, 2026</p>
-        <p class="summary">Runs the agent runtime, inference engine, and third-party applications in separately attested confidential VMs on Arm CCA, with under 5.15% overhead compared to a multi-process deployment on a commodity OS.</p>
         <div class="pub-links">
           <a href="papers/agentee-2026.pdf">PDF</a>
           <a href="https://arxiv.org/abs/2604.18231">arXiv</a>
@@ -461,7 +515,6 @@
         <h3>Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components</h3>
         <p class="authors">Amir Al Sadi, <b>Sina Abdollahi</b>, Adrien Ghosn, Hamed Haddadi, Marios Kogias</p>
         <p class="venue">The 2026 ACM SIGOPS Annual Technical Conference (ATC 2026), 2026</p>
-        <p class="summary">Presents Mica, a confidential computing architecture on Arm CCA that lets tenants define, restrict, and attest every communication path between components, so pipelines of TEEs do not have to trust one another.</p>
         <div class="pub-links">
           <a href="papers/mica-2026.pdf">PDF</a>
           <a href="https://arxiv.org/abs/2603.03403">arXiv</a>
@@ -472,7 +525,6 @@
         <h3>CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Amir Al Sadi, David Kotz, Marios Kogias, Hamed Haddadi</p>
         <p class="venue">11th IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026</p>
-        <p class="summary">Adds Confidential Shared Memory to Arm CCA firmware so confidential VMs can share memory that the hypervisor cannot read, cutting CPU cycles for inter-CVM communication by up to 209× compared to encrypted channels.</p>
         <div class="pub-links">
           <a href="papers/caec-2026.pdf">PDF</a>
           <a href="https://arxiv.org/abs/2512.01594">arXiv</a>
@@ -496,7 +548,6 @@
         <h3>GuaranTEE: Towards Attestable and Private ML with CCA</h3>
         <p class="authors">Sandra Siby, <b>Sina Abdollahi</b>, Mohammad M. Maheri, Marios Kogias, Hamed Haddadi</p>
         <p class="venue">EuroMLSys &#x27;24: Proceedings of the 4th Workshop on Machine Learning and Systems, 2024</p>
-        <p class="summary">A framework for attestable, private machine learning on edge devices that runs models inside Arm CCA realms, with an openly released prototype.</p>
         <div class="pub-links">
           <a href="papers/guarantee-2024.pdf">PDF</a>
           <a href="https://dl.acm.org/doi/10.1145/3642970.3655845">ACM</a>
@@ -605,21 +656,12 @@
     <h2 id="projects-h">Projects</h2>
     <ul class="entries">
       <li>
-        <strong><a href="https://comet-cc.github.io/">COMET</a></strong>
+        <strong><a href="https://comet-cc.github.io/">COMET</a> · <a href="https://github.com/comet-cc">GitHub</a></strong>
         <span>An initiative from the NetSys Lab at Imperial College London on using confidential computing architectures to provide private, trusted, and configurable machine-learning models on consumer devices.</span>
-      </li>
-      <li>
-        <strong><a href="https://c3infer.github.io/">C3Infer</a></strong>
-        <span>Compartmentalized, Confidential, and Certified AI Inference: a joint project on secure multi-component pipelines for trusted execution environments, targeting Arm CCA.</span>
       </li>
     </ul>
   </section>
 
-  <section id="contact" aria-labelledby="contact-h">
-    <h2 id="contact-h">Contact</h2>
-    <p>I am always happy to discuss potential collaborations. Email me at <a href="mailto:sinaabdollahip@gmail.com">sinaabdollahip@gmail.com</a>.</p>
-    <p class="loc">Huxley Building, South Kensington Campus, Imperial College London, United Kingdom</p>
-  </section>
 
 </main>
 

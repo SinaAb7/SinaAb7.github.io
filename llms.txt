@@ -22,7 +22,14 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
 
 ## Publications
 
-1. **AgenTEE: Confidential LLM Agent Execution on Edge Devices** (2026)
+1. **Airlock: Robust Sandboxing and Governance of Rogue Agents** (2026)
+   Sina Abdollahi, Amir Al Sadi, Marios Kogias, Hamed Haddadi, Adrien Ghosn, Antoine Delignat-Lavaud, Manuel Costa, Mark Russinovich.
+   arXiv preprint, 2026.
+   Pairs each agent's VM with an Airlock VM, each in a separate hardware-isolated TEE on Arm CCA, so that network, filesystem and credential policies and tamper-proof auditing hold even if the agent VM is fully compromised.
+   - [PDF](https://sinaab7.github.io/papers/airlock-2026.pdf)
+   - [arXiv](https://arxiv.org/abs/2611.31010)
+
+2. **AgenTEE: Confidential LLM Agent Execution on Edge Devices** (2026)
    Sina Abdollahi, Mohammad M. Maheri, Javad Forough, Amir Al Sadi, Josh Millar, David Kotz, Marios Kogias, Hamed Haddadi.
    EuroMLSys '26: Proceedings of the Sixth European Workshop on Machine Learning and Systems, 2026.
    Runs the agent runtime, inference engine, and third-party applications in separately attested confidential VMs on Arm CCA, with under 5.15% overhead compared to a multi-process deployment on a commodity OS.
@@ -31,7 +38,7 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
    - [ACM](https://doi.org/10.1145/3805621.3807660)
    - [Code](https://github.com/comet-cc/AgenTEE)
 
-2. **Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components** (2026)
+3. **Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components** (2026)
    Amir Al Sadi, Sina Abdollahi, Adrien Ghosn, Hamed Haddadi, Marios Kogias.
    The 2026 ACM SIGOPS Annual Technical Conference (ATC 2026), 2026.
    Presents Mica, a confidential computing architecture on Arm CCA that lets tenants define, restrict, and attest every communication path between components, so pipelines of TEEs do not have to trust one another.
@@ -39,7 +46,7 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
    - [arXiv](https://arxiv.org/abs/2603.03403)
    - [Code](https://github.com/c3infer/c3infer)
 
-3. **CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA** (2026)
+4. **CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA** (2026)
    Sina Abdollahi, Amir Al Sadi, David Kotz, Marios Kogias, Hamed Haddadi.
    11th IEEE European Symposium on Security and Privacy (EuroS&P), 2026.
    Adds Confidential Shared Memory to Arm CCA firmware so confidential VMs can share memory that the hypervisor cannot read, cutting CPU cycles for inter-CVM communication by up to 209× compared to encrypted channels.
@@ -48,14 +55,14 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
    - [Code](https://github.com/comet-cc/CAEC)
    - [Project page](https://caec-paper.github.io/)
 
-4. **An Early Experience with Confidential Computing Architecture for On-Device Model Protection** (2025)
+5. **An Early Experience with Confidential Computing Architecture for On-Device Model Protection** (2025)
    Sina Abdollahi, Mohammad M. Maheri, Sandra Siby, Marios Kogias, Hamed Haddadi.
    IEEE European Symposium on Security and Privacy Workshops (SysTEX), 2025.
    - [PDF](https://sinaab7.github.io/papers/early-experience-cca-2025.pdf)
    - [IEEE](https://ieeexplore.ieee.org/document/11129511)
    - [arXiv](https://arxiv.org/abs/2504.08508)
 
-5. **GuaranTEE: Towards Attestable and Private ML with CCA** (2024)
+6. **GuaranTEE: Towards Attestable and Private ML with CCA** (2024)
    Sandra Siby, Sina Abdollahi, Mohammad M. Maheri, Marios Kogias, Hamed Haddadi.
    EuroMLSys '24: Proceedings of the 4th Workshop on Machine Learning and Systems, 2024.
    A framework for attestable, private machine learning on edge devices that runs models inside Arm CCA realms, with an openly released prototype.
@@ -64,13 +71,13 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
    - [arXiv](https://arxiv.org/abs/2404.00190)
    - [Code](https://github.com/comet-cc/GuaranTEE)
 
-6. **P4: Towards Private, Personalized, and Peer-to-Peer Learning** (2024)
+7. **P4: Towards Private, Personalized, and Peer-to-Peer Learning** (2024)
    Mohammad Mahdi Maheri, Sandra Siby, Sina Abdollahi, Anastasia Borovykh, Hamed Haddadi.
    arXiv preprint, 2024.
    - [PDF](https://sinaab7.github.io/papers/p4-2024.pdf)
    - [arXiv](https://arxiv.org/abs/2405.17697)
 
-7. **Highly Efficient and Revocable CP-ABE with Outsourcing Decryption for IoT** (2023)
+8. **Highly Efficient and Revocable CP-ABE with Outsourcing Decryption for IoT** (2023)
    Sina Abdollahi, Javad Mohajeri, Mahmoud Salmasizadeh.
    The ISC International Journal of Information Security (ISeCure), 2023.
    - [ResearchGate](https://www.researchgate.net/profile/Sina-Abdollahi/publication/364184693_Highly_Efficient_and_Revocable_CP-ABE_with_Outsourcing_Decryption_for_IoT_extended_version)
@@ -101,5 +108,4 @@ Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
 
 ## Projects
 
-- [COMET](https://comet-cc.github.io/): An initiative from the NetSys Lab at Imperial College London on using confidential computing architectures to provide private, trusted, and configurable machine-learning models on consumer devices.
-- [C3Infer](https://c3infer.github.io/): Compartmentalized, Confidential, and Certified AI Inference: a joint project on secure multi-component pipelines for trusted execution environments, targeting Arm CCA.
+- [COMET](https://comet-cc.github.io/) ([GitHub](https://github.com/comet-cc)): An initiative from the NetSys Lab at Imperial College London on using confidential computing architectures to provide private, trusted, and configurable machine-learning models on consumer devices.
