@@ -448,6 +448,13 @@
   .entries strong { font-weight: 600; }
   .entries span { display: block; color: var(--muted); font-size: 15.5px; }
 
+  .download {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px;
+    background: var(--accent); color: var(--bg); font-weight: 600; font-size: 15.5px; text-decoration: none;
+  }
+  .download:hover { filter: brightness(1.08); }
+  .download svg { width: 16px; height: 16px; }
+
   footer { border-top: 1px solid var(--line); padding: 24px 0 44px; color: var(--muted); font-size: 14.5px; }
 
   @media print {
@@ -468,6 +475,7 @@
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#skills">Skills</a>
+    <a href="#resume">Résumé</a>
     <button id="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Switch theme">
       <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
     </button>
@@ -678,7 +686,13 @@
       </li>
     </ul>
   </section>
-
+  <section id="resume" aria-labelledby="resume-h">
+    <h2 id="resume-h">Résumé</h2>
+    <a class="download" href="resume.pdf" download="Sina-Abdollahi-Resume.pdf">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8.5M4.5 6.8 8 10.3l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Download résumé (PDF)
+    </a>
+  </section>
 
 </main>
 
