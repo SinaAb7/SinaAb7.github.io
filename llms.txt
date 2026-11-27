@@ -38,6 +38,7 @@ Confidential Computing, Virtualization, Agent Security.
    - [arXiv](https://arxiv.org/abs/2604.18231)
    - [ACM](https://doi.org/10.1145/3805621.3807660)
    - [Code](https://github.com/comet-cc/AgenTEE)
+   - [Project page](https://agentee-paper.github.io/)
 
 3. **Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components** (2026)
    Amir Al Sadi, Sina Abdollahi, Adrien Ghosn, Hamed Haddadi, Marios Kogias.
@@ -46,6 +47,7 @@ Confidential Computing, Virtualization, Agent Security.
    - [PDF](https://sinaab7.github.io/papers/mica-2026.pdf)
    - [arXiv](https://arxiv.org/abs/2603.03403)
    - [Code](https://github.com/c3infer/c3infer)
+   - [ACM](https://dl.acm.org/doi/10.1145/3828523.3857024)
 
 4. **CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA** (2026)
    Sina Abdollahi, Amir Al Sadi, David Kotz, Marios Kogias, Hamed Haddadi.
@@ -62,6 +64,7 @@ Confidential Computing, Virtualization, Agent Security.
    - [PDF](https://sinaab7.github.io/papers/early-experience-cca-2025.pdf)
    - [IEEE](https://ieeexplore.ieee.org/document/11129511)
    - [arXiv](https://arxiv.org/abs/2504.08508)
+   - [Code](https://github.com/comet-cc/CCA-Evaluation)
 
 6. **GuaranTEE: Towards Attestable and Private ML with CCA** (2024)
    Sandra Siby, Sina Abdollahi, Mohammad M. Maheri, Marios Kogias, Hamed Haddadi.
