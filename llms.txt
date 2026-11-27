@@ -18,7 +18,7 @@ I am a PhD student in Computing at Imperial College London, working at the inter
 
 ## Research interests
 
-Confidential Computing, Virtualization, Trustworthy AI, Agent Security.
+Confidential Computing, Virtualization, Agent Security.
 
 ## Publications
 
