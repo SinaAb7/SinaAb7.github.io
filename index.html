@@ -12,7 +12,15 @@
 <meta property="og:title" content="Sina Abdollahi · Confidential Computing and Trustworthy AI">
 <meta property="og:description" content="Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems.">
 <meta property="og:url" content="https://sinaab7.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e79'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f6b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+<script>
+  // Apply a saved theme choice before the page paints.
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 
 <script type="application/ld+json">
 {
@@ -357,89 +365,87 @@
 
 <style>
   :root {
-    --bg: #fbfaf7;
-    --surface: #ffffff;
-    --text: #1d2127;
-    --muted: #5d6672;
-    --line: #e3e0d8;
-    --accent: #1f4e79;
-    --accent-soft: #e8eef5;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --bg: #fafaf7; --surface: #ffffff; --text: #14202c; --muted: #5f6b73; --line: #e2e4de;
+    --accent: #1f6f6b; --accent-soft: #e3f0ee; --hero-a: #dcefec; --hero-b: #f4eedd;
+    --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
     --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #14171b;
-      --surface: #1b1f25;
-      --text: #e6e8eb;
-      --muted: #9aa3ae;
-      --line: #2c323a;
-      --accent: #8fbbe6;
-      --accent-soft: #1f2a36;
+    :root:not([data-theme="light"]) {
+      --bg: #0f1417; --surface: #171d21; --text: #e7ebec; --muted: #98a4aa; --line: #273036;
+      --accent: #6fc7bf; --accent-soft: #17302f; --hero-a: #143033; --hero-b: #1d2128;
     }
+  }
+  :root[data-theme="dark"] {
+      --bg: #0f1417; --surface: #171d21; --text: #e7ebec; --muted: #98a4aa; --line: #273036;
+      --accent: #6fc7bf; --accent-soft: #17302f; --hero-a: #143033; --hero-b: #1d2128;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 17px/1.65 var(--sans);
-  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 var(--sans); }
   a { color: var(--accent); text-underline-offset: 3px; }
   a:hover { text-decoration-thickness: 2px; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
   nav {
     position: sticky; top: 0; z-index: 5;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(8px);
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
   }
-  nav .wrap { display: flex; gap: 20px; align-items: center; padding-top: 12px; padding-bottom: 12px; overflow-x: auto; }
+  nav .wrap { display: flex; gap: 20px; align-items: center; padding-top: 10px; padding-bottom: 10px; overflow-x: auto; }
   nav a { color: var(--muted); text-decoration: none; font-size: 15px; white-space: nowrap; }
   nav a:hover { color: var(--accent); }
-  nav .name { color: var(--text); font-family: var(--serif); font-weight: 600; font-size: 17px; margin-right: auto; }
+  nav .name { color: var(--text); font-family: var(--display); font-weight: 600; font-size: 18px; margin-right: auto; }
+  #theme-toggle {
+    flex: none; width: 34px; height: 34px; padding: 0; display: grid; place-items: center;
+    border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--text); cursor: pointer;
+  }
+  #theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  #theme-toggle svg { width: 16px; height: 16px; }
 
-  header { padding: 64px 0 28px; }
-  h1 { font: 600 clamp(34px, 6vw, 46px)/1.1 var(--serif); margin: 0 0 10px; letter-spacing: -0.01em; }
-  .role { font-size: 19px; color: var(--muted); margin: 0 0 22px; }
-  .bio { margin: 0 0 22px; text-wrap: pretty; }
+  .hero {
+    background:
+      radial-gradient(720px 300px at 8% 0%, var(--hero-a), transparent 72%),
+      radial-gradient(620px 280px at 96% 8%, var(--hero-b), transparent 70%);
+    border-bottom: 1px solid var(--line);
+  }
+  header { padding: 64px 0 40px; }
+  h1 { font: 600 clamp(38px, 7vw, 54px)/1.05 var(--display); margin: 0 0 12px; letter-spacing: -0.02em; }
+  .role { font-size: 19px; color: var(--accent); font-weight: 500; margin: 0 0 20px; }
+  .bio { margin: 0 0 24px; max-width: 760px; text-wrap: pretty; }
   .links { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
   .links a {
     display: inline-block; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
     background: var(--surface); text-decoration: none; font-size: 15px;
   }
   .links a:hover { border-color: var(--accent); }
+  .links li:first-child a { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 500; }
 
   section { padding: 34px 0; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
-  h2 { font: 600 25px/1.2 var(--serif); margin: 0 0 18px; }
+  main section:first-child { border-top: 0; }
+  h2 { font: 600 27px/1.2 var(--display); margin: 0 0 18px; letter-spacing: -0.01em; }
+  h2::after { content: ""; display: block; width: 36px; height: 3px; border-radius: 2px; background: var(--accent); margin-top: 8px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
-  .tags li { background: var(--accent-soft); color: var(--accent); padding: 4px 12px; border-radius: 6px; font-size: 15px; }
+  .tags li { background: var(--accent-soft); color: var(--accent); padding: 4px 12px; border-radius: 6px; font-size: 15px; font-weight: 500; }
 
-  .pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-  .pub { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 13px 18px; }
-  .pub h3 { font: 600 17px/1.35 var(--serif); margin: 0 0 3px; text-wrap: balance; }
-  .authors { margin: 0 0 4px; font-size: 15.5px; color: var(--muted); }
+  .pubs { list-style: none; padding: 0; margin: 0; }
+  .pub { padding: 9px 0; line-height: 1.5; }
+  .pub + .pub { border-top: 1px solid var(--line); }
+  .pub h3 { font: 600 16.5px/1.35 var(--sans); margin: 0 0 1px; }
+  .authors { margin: 0; font-size: 15px; color: var(--muted); }
   .authors b { color: var(--text); font-weight: 600; }
-  .venue { margin: 0 0 5px; font-size: 15.5px; font-style: italic; }
-  .summary { margin: 0 0 10px; font-size: 15.5px; }
-  .pub-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; align-items: baseline; }
-  details { font-size: 15px; }
-  details summary { cursor: pointer; color: var(--accent); }
-  pre {
-    font: 13px/1.5 var(--mono); background: var(--bg); border: 1px solid var(--line);
-    border-radius: 8px; padding: 12px; overflow-x: auto; margin: 10px 0 0;
-  }
-  .loc { color: var(--muted); font-size: 15.5px; }
-  .year { font: 600 14px var(--sans); color: var(--muted); letter-spacing: 0.08em; margin: 8px 0 -4px; }
+  .venue { display: inline; margin: 0; font-size: 15px; font-style: italic; }
+  .pub-links { display: inline-flex; flex-wrap: wrap; gap: 12px; margin-left: 10px; font-size: 15px; }
+  .year { font: 600 20px var(--display); color: var(--accent); margin: 16px 0 2px; }
+  .year:first-child { margin-top: 0; }
 
   .entries { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
   .entries strong { font-weight: 600; }
   .entries span { display: block; color: var(--muted); font-size: 15.5px; }
 
-  footer { border-top: 1px solid var(--line); padding: 26px 0 50px; color: var(--muted); font-size: 14.5px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 44px; color: var(--muted); font-size: 14.5px; }
 
   @media print {
     nav { display: none; }
@@ -457,11 +463,14 @@
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#skills">Skills</a>
+    <button id="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Switch theme">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
+    </button>
   </div>
 </nav>
 
-<main class="wrap" id="top">
-
+<div class="hero" id="top">
+  <div class="wrap">
   <header>
     <h1>Sina Abdollahi</h1>
     <p class="role">PhD Student in Computing · Imperial College London</p>
@@ -476,6 +485,10 @@
       <li><a href="mailto:sinaabdollahip@gmail.com">Email</a></li>
     </ul>
   </header>
+  </div>
+</div>
+
+<main class="wrap">
 
   <section id="research" aria-labelledby="research-h">
     <h2 id="research-h">Research interests</h2>
@@ -667,9 +680,20 @@
 
 <footer>
   <div class="wrap">
-    Machine-readable versions of this page: <a href="llms.txt">llms.txt</a> (Markdown) and schema.org JSON-LD in the page source.
+    © 2026 Sina Abdollahi
+    <a class="sr-only" href="llms.txt">Plain-text (Markdown) version of this page for AI agents</a>
   </div>
 </footer>
+
+<script>
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var root = document.documentElement;
+    var current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+</script>
 
 </body>
 </html>
