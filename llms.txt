@@ -100,7 +100,7 @@ Confidential Computing, Virtualization, Agent Security.
 
 ## Education
 
-- PhD in Computing, Imperial College London (Apr 2023 – present). London, United Kingdom. Supervisors: Hamed Haddadi and Marios Kogias.
+- PhD in Computing, Imperial College London (Apr 2023 – present). London, United Kingdom. Supervisor: Hamed Haddadi.
 - MSc in Electrical Engineering (Secure Communication and Cryptography), Sharif University of Technology (Sept 2019 – Mar 2022). Tehran, Iran. Thesis: analysis of lightweight attribute-based encryption schemes, with two new schemes proposed. GPA 3.74 / 4.00. Ranked 3rd of 10 MSc students.
 - BSc in Electrical Engineering (Communication Systems), Ferdowsi University of Mashhad (Sept 2015 – Sept 2019). Mashhad, Iran. GPA 3.86 / 4.00. Ranked 3rd of 150 BSc students.
 
