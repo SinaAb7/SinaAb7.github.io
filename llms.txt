@@ -1,6 +1,6 @@
 # Sina Abdollahi
 
-> Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems. Member of the NetSys Lab, supervised by Hamed Haddadi.
+> Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems. Member of the NetSys Lab, supervised by Prof. Haddadi.
 
 - Homepage: https://sinaab7.github.io/
 - Email: s.abdollahi22@imperial.ac.uk
@@ -15,7 +15,7 @@
 
 ## Bio
 
-I am a PhD student in Computing at Imperial College London, working at the intersection of Confidential Computing, Systems Security, and AI. My research focuses on building trustworthy agentic (and AI) systems using hardware-backed isolation guarantees and compartmentalization. I am a member of the NetSys Lab, supervised by Hamed Haddadi.
+I am a PhD student in Computing at Imperial College London, working at the intersection of Confidential Computing, Systems Security, and AI. My research focuses on building trustworthy agentic (and AI) systems using hardware-backed isolation guarantees and compartmentalization. I am a member of the NetSys Lab, supervised by Prof. Haddadi.
 
 ## Research interests
 
@@ -100,7 +100,7 @@ Confidential Computing, Virtualization, Agent Security.
 
 ## Education
 
-- PhD in Computing, Imperial College London (Apr 2023 – present). London, United Kingdom. Supervisor: Hamed Haddadi.
+- PhD in Computing, Imperial College London (Apr 2023 – present). London, United Kingdom. Supervisor: Prof. Haddadi.
 - MSc in Electrical Engineering (Secure Communication and Cryptography), Sharif University of Technology (Sept 2019 – Mar 2022). Tehran, Iran. Thesis: analysis of lightweight attribute-based encryption schemes, with two new schemes proposed. GPA 3.74 / 4.00. Ranked 3rd of 10 MSc students.
 - BSc in Electrical Engineering (Communication Systems), Ferdowsi University of Mashhad (Sept 2015 – Sept 2019). Mashhad, Iran. GPA 3.86 / 4.00. Ranked 3rd of 150 BSc students.
 
