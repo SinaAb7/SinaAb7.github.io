@@ -3,7 +3,7 @@
 > Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems. Member of the NetSys Lab, supervised by Hamed Haddadi.
 
 - Homepage: https://sinaab7.github.io/
-- Email: sinaabdollahip@gmail.com
+- Email: s.abdollahi22@imperial.ac.uk
 - Résumé (PDF, 2 pages): https://sinaab7.github.io/resume.pdf
 - CV (PDF, 2 pages): https://sinaab7.github.io/cv.pdf
 - Google Scholar: https://scholar.google.com/citations?user=dXslr1cAAAAJ&hl=en
