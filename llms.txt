@@ -19,10 +19,6 @@ I am a PhD student in Computing at Imperial College London. I work at the inters
 
 During my PhD I have built several confidential computing systems. [CAEC](https://caec-paper.github.io/) introduces confidential shared memory between confidential VMs (CVMs) as a first-class primitive for attestable, secure, and fast inter-CVM communication. [Mica](https://dl.acm.org/doi/10.1145/3828523.3857024) enforces and attests policy-controlled channels among CVMs and with the outside world, enabling pipelines of mutually distrusting CVMs. In summer 2026 I interned at Microsoft Azure Research, where I developed a [virtual data diode](https://www.youtube.com/watch?v=aNj2eNEyBVg) for hardware-enforced network isolation of CVMs.
 
-## Research interests
-
-Confidential Computing, Virtualization, Agent Security.
-
 ## Publications
 
 1. **Airlock: Robust Sandboxing and Governance of Rogue Agents** (2026)
