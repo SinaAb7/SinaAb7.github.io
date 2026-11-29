@@ -17,7 +17,7 @@
 
 I am a PhD student in Computing at Imperial College London. I work at the intersection of confidential computing, systems security, and AI. My research focuses on building trustworthy systems, using hardware-backed isolation and compartmentalization to keep data and computation protected even when parts of the system are compromised. I am a member of the NetSys Lab, led by Prof. Haddadi.
 
-During my PhD I have built several confidential computing systems. [CAEC](https://caec-paper.github.io/) introduces confidential shared memory between confidential VMs (CVMs) as a first-class primitive for attestable, secure, and fast inter-CVM communication. [Mica](https://dl.acm.org/doi/10.1145/3828523.3857024) enforces and attests policy-controlled channels among CVMs and with the outside world, enabling pipelines of mutually distrusting CVMs. In summer 2026 I interned at Microsoft Azure Research, where I developed a virtual data diode for policy-based networking of CVMs.
+During my PhD I have built several confidential computing systems. [CAEC](https://caec-paper.github.io/) introduces confidential shared memory between confidential VMs (CVMs) as a first-class primitive for attestable, secure, and fast inter-CVM communication. [Mica](https://dl.acm.org/doi/10.1145/3828523.3857024) enforces and attests policy-controlled channels among CVMs and with the outside world, enabling pipelines of mutually distrusting CVMs. In summer 2026 I interned at Microsoft Azure Research, where I developed a virtual data diode for policy-enforced networking of CVMs.
 
 ## Research interests
 
