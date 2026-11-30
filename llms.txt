@@ -1,6 +1,6 @@
 # Sina Abdollahi
 
-> Sina Abdollahi is a PhD student in Computing at Imperial College London working on confidential computing, systems security, and trustworthy AI and agent systems. Member of the NetSys Lab, supervised by Prof. Haddadi.
+> Sina Abdollahi is a PhD student at Imperial College London and a member of the NetSys Lab, building secure systems with confidential computing and compartmentalization. Supervised by Prof. Haddadi.
 
 - Homepage: https://sinaab7.github.io/
 - Email: s.abdollahi22@imperial.ac.uk
@@ -15,7 +15,7 @@
 
 ## Bio
 
-I am a PhD student in Computing at Imperial College London. I work at the intersection of systems security and AI. My research focuses on building trustworthy systems with confidential computing and compartmentalization: systems that are protected from the hosting platform and from compromised parts of themselves (such as a compromised agent), and whose security properties can be proven to third parties through attestation. I am a member of the NetSys Lab, led by Prof. Haddadi.
+I am a PhD student in Computing at Imperial College London. I work at the intersection of systems security and AI. My research focuses on building secure systems with confidential computing and compartmentalization: systems that are protected from the hosting platform and from compromised parts of themselves (such as a compromised agent), and whose security properties can be proven to third parties through attestation. I am a member of the NetSys Lab, led by Prof. Haddadi.
 
 During my PhD I have built several confidential computing systems. [CAEC](https://caec-paper.github.io/) introduces confidential shared memory between confidential VMs (cVMs) as a first-class primitive for attestable, secure, and fast inter-cVM communication. [Mica](https://dl.acm.org/doi/10.1145/3828523.3857024) enforces and attests policy-controlled channels among cVMs and with the outside world, enabling pipelines of mutually distrusting cVMs. In summer 2026 I interned at Microsoft Azure Research, where I worked on confidential computing for data sovereignty.
 
