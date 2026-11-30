@@ -93,7 +93,7 @@ During my PhD I have built several confidential computing systems. [CAEC](https:
 ## Teaching
 
 - Teaching Assistant, Sensing and IoT Laboratory (Sept–Dec 2024 and Sept–Dec 2025). Imperial College London.
-- Teaching Assistant, System Performance Engineering (Jan–Mar 2024 and Jan–Mar 2025). Imperial College London.
+- Teaching Assistant, System Performance Engineering (Jan–Mar 2024, Jan–Mar 2025 and Jan–Mar 2026). Imperial College London.
 - Teaching Assistant, Mathematics of Cryptography (Sept–Dec 2021). Sharif University of Technology.
 
 ## Education
