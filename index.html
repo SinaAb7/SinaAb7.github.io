@@ -438,7 +438,8 @@
   .pub h3 { font: 600 16.5px/1.35 var(--sans); margin: 0 0 1px; }
   .authors { margin: 0; font-size: 15px; color: var(--muted); }
   .authors b { color: var(--text); font-weight: 600; }
-  .venue { display: inline; margin: 0; font-size: 15px; font-style: italic; }
+  .venue { display: inline; margin: 0; font-size: 15px; }
+  .venue-tag { color: var(--accent); font-weight: 700; }
   .pub-links { display: inline-flex; flex-wrap: wrap; gap: 12px; margin-left: 10px; font-size: 15px; }
   .year { font: 600 20px var(--display); color: var(--accent); margin: 16px 0 2px; }
   .year:first-child { margin-top: 0; }
@@ -510,7 +511,7 @@
       <li class="pub">
         <h3>Airlock: Robust Sandboxing and Governance of Rogue Agents</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Amir Al Sadi, Marios Kogias, Hamed Haddadi, Adrien Ghosn, Antoine Delignat-Lavaud, Manuel Costa, Mark Russinovich</p>
-        <p class="venue">arXiv preprint, 2026</p>
+        <p class="venue"><b class="venue-tag">arXiv 2026</b> · Preprint</p>
         <div class="pub-links">
           <a href="papers/airlock-2026.pdf">PDF</a>
         </div>
@@ -518,7 +519,7 @@
       <li class="pub">
         <h3>AgenTEE: Confidential LLM Agent Execution on Edge Devices</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Mohammad M. Maheri, Javad Forough, Amir Al Sadi, Josh Millar, David Kotz, Marios Kogias, Hamed Haddadi</p>
-        <p class="venue">EuroMLSys &#x27;26: Proceedings of the Sixth European Workshop on Machine Learning and Systems, 2026</p>
+        <p class="venue"><b class="venue-tag">EuroMLSys &#x27;26</b> · Sixth European Workshop on Machine Learning and Systems</p>
         <div class="pub-links">
           <a href="papers/agentee-2026.pdf">PDF</a>
           <a href="https://doi.org/10.1145/3805621.3807660">ACM</a>
@@ -529,7 +530,7 @@
       <li class="pub">
         <h3>Sharing is caring: Attestable and Trusted Cloud Pipelines out of Distrustful Components</h3>
         <p class="authors">Amir Al Sadi, <b>Sina Abdollahi</b>, Adrien Ghosn, Hamed Haddadi, Marios Kogias</p>
-        <p class="venue">The 2026 ACM SIGOPS Annual Technical Conference (ATC 2026), 2026</p>
+        <p class="venue"><b class="venue-tag">ATC 2026</b> · The 2026 ACM SIGOPS Annual Technical Conference</p>
         <div class="pub-links">
           <a href="papers/mica-2026.pdf">PDF</a>
           <a href="https://dl.acm.org/doi/10.1145/3828523.3857024">ACM</a>
@@ -539,7 +540,7 @@
       <li class="pub">
         <h3>CAEC: Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Amir Al Sadi, David Kotz, Marios Kogias, Hamed Haddadi</p>
-        <p class="venue">11th IEEE European Symposium on Security and Privacy (EuroS&amp;P), 2026</p>
+        <p class="venue"><b class="venue-tag">EuroS&amp;P 2026</b> · 11th IEEE European Symposium on Security and Privacy</p>
         <div class="pub-links">
           <a href="papers/caec-2026.pdf">PDF</a>
           <a href="https://github.com/comet-cc/CAEC">Code</a>
@@ -550,7 +551,7 @@
       <li class="pub">
         <h3>An Early Experience with Confidential Computing Architecture for On-Device Model Protection</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Mohammad M. Maheri, Sandra Siby, Marios Kogias, Hamed Haddadi</p>
-        <p class="venue">IEEE European Symposium on Security and Privacy Workshops (SysTEX), 2025</p>
+        <p class="venue"><b class="venue-tag">SysTEX 2025</b> · IEEE European Symposium on Security and Privacy Workshops</p>
         <div class="pub-links">
           <a href="papers/early-experience-cca-2025.pdf">PDF</a>
           <a href="https://ieeexplore.ieee.org/document/11129511">IEEE</a>
@@ -561,7 +562,7 @@
       <li class="pub">
         <h3>GuaranTEE: Towards Attestable and Private ML with CCA</h3>
         <p class="authors">Sandra Siby, <b>Sina Abdollahi</b>, Mohammad M. Maheri, Marios Kogias, Hamed Haddadi</p>
-        <p class="venue">EuroMLSys &#x27;24: Proceedings of the 4th Workshop on Machine Learning and Systems, 2024</p>
+        <p class="venue"><b class="venue-tag">EuroMLSys &#x27;24</b> · 4th Workshop on Machine Learning and Systems</p>
         <div class="pub-links">
           <a href="papers/guarantee-2024.pdf">PDF</a>
           <a href="https://dl.acm.org/doi/10.1145/3642970.3655845">ACM</a>
@@ -571,7 +572,7 @@
       <li class="pub">
         <h3>P4: Towards Private, Personalized, and Peer-to-Peer Learning</h3>
         <p class="authors">Mohammad Mahdi Maheri, Sandra Siby, <b>Sina Abdollahi</b>, Anastasia Borovykh, Hamed Haddadi</p>
-        <p class="venue">arXiv preprint, 2024</p>
+        <p class="venue"><b class="venue-tag">arXiv 2024</b> · Preprint</p>
         <div class="pub-links">
           <a href="papers/p4-2024.pdf">PDF</a>
         </div>
@@ -580,7 +581,7 @@
       <li class="pub">
         <h3>Highly Efficient and Revocable CP-ABE with Outsourcing Decryption for IoT</h3>
         <p class="authors"><b>Sina Abdollahi</b>, Javad Mohajeri, Mahmoud Salmasizadeh</p>
-        <p class="venue">The ISC International Journal of Information Security (ISeCure), 2023</p>
+        <p class="venue"><b class="venue-tag">ISeCure 2023</b> · ISC International Journal of Information Security</p>
         <div class="pub-links">
           <a href="https://www.researchgate.net/profile/Sina-Abdollahi/publication/364184693_Highly_Efficient_and_Revocable_CP-ABE_with_Outsourcing_Decryption_for_IoT_extended_version">ResearchGate</a>
         </div>
