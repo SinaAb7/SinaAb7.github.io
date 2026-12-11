@@ -104,10 +104,10 @@ During my PhD I have built several confidential computing systems. [CAEC](https:
 
 ## Skills
 
-- Programming languages: C, C++, Rust, Python, MATLAB
+- Programming languages: C, C++, Rust, Python, Shell, MATLAB
 - Systems and platforms: Arm CCA, Linux, Windows
 - Low-level and virtualisation: KVM, Hyper-V, kvmtool, QEMU, OpenVMM
-- Tooling: Git, Docker, build and experiment orchestration, LaTeX
+- Tooling: Git, Docker, Make, CMake, LaTeX
 
 ## Projects
 
