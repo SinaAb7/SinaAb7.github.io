@@ -4,7 +4,7 @@
 
 - Homepage: https://sinaab7.github.io/
 - Email: s.abdollahi22@imperial.ac.uk
-- Résumé (PDF, 2 pages): https://sinaab7.github.io/resume.pdf
+- Résumé (PDF, 1 page): https://sinaab7.github.io/resume.pdf
 - CV (PDF, 2 pages): https://sinaab7.github.io/cv.pdf
 - Google Scholar: https://scholar.google.com/citations?user=dXslr1cAAAAJ&hl=en
 - ORCID: https://orcid.org/0009-0008-3024-3106
@@ -107,6 +107,7 @@ During my PhD I have built several confidential computing systems. [CAEC](https:
 - Programming languages: C, C++, Rust, Python, MATLAB
 - Systems and platforms: Arm CCA, Linux, Windows
 - Low-level and virtualisation: KVM, Hyper-V, kvmtool, QEMU, OpenVMM
+- Tooling: Git, Docker, build and experiment orchestration, LaTeX
 
 ## Projects
 
